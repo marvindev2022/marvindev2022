@@ -5,7 +5,20 @@
 Construo produtos e infraestrutura de IA aplicada que fazem times de engenharia entregarem mais rápido.  
 Do problema ao código em produção: arquitetura, backend, frontend, deploy e monitoração.
 
-🌐 [Portfólio](https://mvr-portfolio.netlify.app) · 💼 [LinkedIn](https://www.linkedin.com/in/marcus-roza/)
+<p align="center"><img src="https://komarev.com/ghpvc/?username=marvindev2022&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+  <a href="https://www.linkedin.com/in/marcus-roza/" target="_blank">
+    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://marcusroza.tech" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.instagram.com/marcus.roza/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/-Instagram-%23ED1A79?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="mailto:contato@marcusroza.tech">
+    <img src="https://img.shields.io/badge/-Email-%23EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 ---
 
