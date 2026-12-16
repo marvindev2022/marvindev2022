@@ -21,7 +21,7 @@ Do problema ao código em produção: arquitetura, backend, frontend, deploy e m
 </p>
 
 <p align="center">
-  <img src="./github-metrics.svg" alt="GitHub metrics" />
+  <img src="https://raw.githubusercontent.com/marvindev2022/marvindev2022/metrics/github-metrics.svg" alt="GitHub metrics" />
 </p>
 
 ---
