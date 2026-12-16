@@ -20,6 +20,10 @@ Do problema ao código em produção: arquitetura, backend, frontend, deploy e m
   </a>
 </p>
 
+<p align="center">
+  <img src="./github-metrics.svg" alt="GitHub metrics" />
+</p>
+
 ---
 
 ## O que faço hoje
