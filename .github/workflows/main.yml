@@ -2,11 +2,14 @@ name: Metrics
 
 on:
   schedule:
-    - cron: "0 0 * * *"   # Atualiza todo dia à meia-noite
-  workflow_dispatch:       # Permite rodar manualmente
+    - cron: "0 0 * * *"
+  workflow_dispatch:
   push:
-    branches:
-      - main               # Atualiza quando fizer push no README
+    branches: [main]
+    paths: [README.md]
+
+permissions:
+  contents: write
 
 jobs:
   github-metrics:
@@ -14,7 +17,9 @@ jobs:
     steps:
       - uses: lowlighter/metrics@latest
         with:
-          github_token: ${{ secrets.METRICS_TOKEN }}
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: github-metrics.svg
+          committer_branch: main
           base: header, activity, community, repositories
           plugin_isocalendar: yes
           plugin_languages: yes
