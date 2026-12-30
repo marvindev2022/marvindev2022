@@ -27,7 +27,7 @@ Meu ponto mais forte é front-end e a arquitetura que liga aplicações; também
 
 ## Problemas que conduzi num SaaS B2B do setor elétrico
 
-- **Contratos:** principal implementador do front-end nas versões V2 e varejo, com entregas no back-end Python e o fluxo de aprovação de ponta a ponta
+- **Contratos:** redigitar dados da venda, montar proposta à mão e correr atrás de assinatura é dor de muita empresa. Implementei e mantive a plataforma que resolve isso, por onde passa todo novo cliente e toda recontratação: o contrato nasce da simulação já preenchido, a proposta sai pronta, há aprovação antes do envio e o time é avisado da assinatura. O front-end foi principalmente meu; o back-end, dividido com o time; o fluxo de aprovação fiz de ponta a ponta
 - **Autenticação:** BFF entre o front-end e as APIs, com login no servidor e token em cookie HttpOnly; desenho depois adotado em outras aplicações
 - **Duplicação entre aplicações:** propus Module Federation, implementei e conduzi o rollout
 - **Permissões:** identifiquei um problema que afetaria todas as plataformas e coordenei a correção
