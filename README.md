@@ -1,9 +1,8 @@
 # Marcus Roza
 
-**Engenheiro de Software · Full-Stack · AI Tooling**
+**Engenheiro de Software · Front-end e Arquitetura de Aplicações · React · TypeScript · Node.js · Full Stack com Python**
 
-Construo produtos e infraestrutura de IA aplicada que fazem times de engenharia entregarem mais rápido.  
-Do problema ao código em produção: arquitetura, backend, frontend, deploy e monitoração.
+Meu ponto mais forte é front-end e a arquitetura que liga aplicações; também entrego o back-end, em Node.js e Python.
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=marvindev2022&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
   <a href="https://www.linkedin.com/in/marcus-roza/" target="_blank">
@@ -26,12 +25,15 @@ Do problema ao código em produção: arquitetura, backend, frontend, deploy e m
 
 ---
 
-## O que faço hoje
+## Problemas que conduzi num SaaS B2B do setor elétrico
 
-- **Full-stack** em monorepo Python + TypeScript — FastAPI, Flask, React 18, GraphQL (Apollo Federation v2)
-- **IA aplicada** — OCR com LLM via Tool Use (10/10 layouts de fatura diferentes corretos em benchmark interno, vs 5/10 com outro modelo), RAG com pgvector, MCP servers, workflows multi-agente com verificação adversarial
-- **Infra de produto** — Kubernetes (GKE), Celery, Docker, Cloud SQL, Redis
-- **Design system** — componentes React reutilizáveis, publicados em pacote npm
+- **Contratos:** redigitar dados da venda, montar proposta à mão e correr atrás de assinatura é dor de muita empresa. Implementei e mantive a plataforma que resolve isso, por onde passa todo novo cliente e toda recontratação: o contrato nasce da simulação já preenchido, a proposta sai pronta, há aprovação antes do envio e o time é avisado da assinatura. O front-end foi principalmente meu; o back-end, dividido com o time; o fluxo de aprovação fiz de ponta a ponta
+- **Autenticação:** BFF entre o front-end e as APIs, com login no servidor e token em cookie HttpOnly; desenho depois adotado em outras aplicações
+- **Duplicação entre aplicações:** propus Module Federation, implementei e conduzi o rollout
+- **Permissões:** identifiquei um problema que afetaria todas as plataformas e coordenei a correção
+- **Iniciativas próprias:** guia de estilo e arquitetura da engenharia, toolkit de IA do time (agentes, skills e comandos) e RAG local com busca híbrida
+
+A maior parte do meu código de trabalho está em repositórios privados.
 
 ---
 
@@ -39,31 +41,24 @@ Do problema ao código em produção: arquitetura, backend, frontend, deploy e m
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| [TreinoZap](https://github.com/marvindev2022/gym) | SaaS para personal trainers — gestão de alunos, treinos e cobranças via WhatsApp | React · Flask · Supabase · Evolution API |
-| [Oficina do Felp](https://github.com/marvindev2022/felpdiesel) | Sistema completo para oficina mecânica — OS, portal do cliente e chat em tempo real | React · Vite · Supabase Realtime |
-| Ducabong / Supermaxitorque | Fork da solução de oficina para cliente Ducabong — OS, avarias, portal e chat | React · Vite · Supabase |
-| PDV Auto-Peças | Ponto de venda para auto-peças — catálogo, controle de estoque e caixa | React · Vite · Supabase |
+| [Tô na Brasa](https://github.com/marvindev2022/tonabrasa) · [demo](https://cardapiotonabrasa.netlify.app) | Plataforma de pedidos que criei sozinho: loja, painel, app do entregador e autenticação própria. Em teste de carga local com 40 abas simuladas, o p95 caiu de 9,3s para 1,5s | React · NestJS · GraphQL · Prisma · PostgreSQL · Redis |
+| Oficina Mecânica | SaaS multi-tenant de ordens de serviço, com portal do cliente e chat em tempo real | React · TypeScript · Supabase |
 
 ---
 
 ## Stack
 
-**Frontend**  
-React · TypeScript · Vite · Next.js · Apollo Client · Cypress · Jest · Tailwind
+**Front-end**  
+React · TypeScript · JavaScript · Vite · Module Federation · Zod · Apollo Client · Tailwind CSS · Cypress · Jest
 
-**Backend**  
-Python · FastAPI · Flask · GraphQL · Celery · PostgreSQL · Redis · Docker
+**Back-end**  
+Node.js · NestJS · Python · FastAPI · Flask · GraphQL · Celery · PostgreSQL · Redis
 
-**AI / Infra**  
-Claude Code · pgvector · Ollama · MCP protocol · GKE · Cloud SQL
+**Arquitetura e operação**  
+BFF · Auth0 · Microfrontends · Docker · Kubernetes
 
----
-
-## Agora
-
-Trabalhando em infraestrutura de IA para amplificar times de engenharia — RAG semântico local, agentes paralelos e skills customizados que codificam o conhecimento operacional do time.
-
-Preparando tech talks sobre **engenharia com IA aplicada**.
+**IA aplicada à engenharia**  
+RAG · agentes · MCP · Claude Code
 
 ---
 
@@ -82,4 +77,4 @@ Preparando tech talks sobre **engenharia com IA aplicada**.
 
 ---
 
-[Portfólio](https://mvr-portfolio.netlify.app) · [LinkedIn](https://www.linkedin.com/in/marcus-roza/)
+[Portfólio](https://marcusroza.tech) · [LinkedIn](https://www.linkedin.com/in/marcus-roza/)
